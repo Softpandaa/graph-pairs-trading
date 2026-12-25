@@ -1,0 +1,9 @@
+archive/
+latex/
+references/
+__pycache__/
+*.pyc
+slides.pdf
+data/ret.parquet
+data/open_close.parquet
+results/simulation/*/
